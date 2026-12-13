@@ -31,7 +31,7 @@ _To be filled in during Week 2-3: retrieval hit rate@k for each configuration._
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/documind.git
+git clone https://github.com/Adarsh1577/documind.git
 cd documind
 python -m venv .venv
 source .venv/bin/activate      # Windows: .venv\Scripts\activate
