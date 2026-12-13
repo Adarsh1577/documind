@@ -12,8 +12,8 @@ Students and professionals spend hours searching long PDFs (syllabi, notes, pape
 
 - [x] PDF text extraction with page numbers
 - [x] Chunking with overlap
-- [ ] Embeddings and vector search (ChromaDB)
-- [ ] Answers with citations from an LLM
+- [x] Embeddings and vector search (ChromaDB)
+- [x] Answers with citations from an LLM
 - [ ] FastAPI backend (`/upload`, `/ask`, `/health`)
 - [ ] Streamlit UI
 - [ ] Retrieval evaluation (hit rate@k on a labelled question set)
