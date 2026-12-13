@@ -30,6 +30,11 @@ class Answer:
     answer: str
     sources: list[SearchResult]
 
+    @property
+    def found(self) -> bool:
+        """False when the model said the document does not contain the answer."""
+        return not self.answer.strip().startswith(NOT_FOUND)
+
 
 def build_prompt(question: str, hits: list[SearchResult]) -> str:
     context = "\n\n".join(

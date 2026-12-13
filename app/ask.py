@@ -38,9 +38,10 @@ def main() -> None:
 
     print(f"\nQuestion: {question}\n")
     print(f"Answer:\n{result.answer}\n")
-    print("Sources used:")
-    for hit in result.sources:
-        print(f"  - {hit.file}, page {hit.page} (score {hit.score})")
+    if result.found:
+        print("Sources used:")
+        for hit in result.sources:
+            print(f"  - {hit.file}, page {hit.page} (score {hit.score})")
 
 
 if __name__ == "__main__":
