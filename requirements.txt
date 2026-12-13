@@ -1,0 +1,8 @@
+pymupdf>=1.24.3
+pytest>=8.0
+
+# Added on later days:
+# sentence-transformers   (Day 4, embeddings)
+# chromadb                (Day 4, vector store)
+# fastapi, uvicorn        (Day 6, API)
+# streamlit               (Week 2, UI)

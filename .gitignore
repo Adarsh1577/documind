@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Secrets - never commit these
+.env
+
+# Local data and vector store
+chroma_db/
+data/uploads/
+data/sample_pdfs/*.pdf
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
