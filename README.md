@@ -14,7 +14,7 @@ Students and professionals spend hours searching long PDFs (syllabi, notes, pape
 - [x] Chunking with overlap
 - [x] Embeddings and vector search (ChromaDB)
 - [x] Answers with citations from an LLM
-- [ ] FastAPI backend (`/upload`, `/ask`, `/health`)
+- [x] FastAPI backend (`/upload`, `/ask`, `/health`)
 - [ ] Streamlit UI
 - [ ] Retrieval evaluation (hit rate@k on a labelled question set)
 - [ ] Hybrid search (BM25 + vectors) and reranking
